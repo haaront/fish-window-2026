@@ -1,0 +1,19 @@
+{
+  "name": "FishWindow",
+  "short_name": "FishWindow",
+  "description": "Fishing map app prototype with live weather, real nearby waters, access points, resources, favorites, and local catch logging.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#06283D",
+  "theme_color": "#06283D",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
